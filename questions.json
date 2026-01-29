@@ -1,0 +1,748 @@
+{
+  "questions": [
+    {
+  "title": "Pregunta",
+  "text": "Tiene un inquilino de Microsoft Entra llamado contoso.com que contiene una unidad administrativa llamada AU1 y dos usuarios llamados User1 y User2. User1 es miembro de AU1.\n\nNecesita realizar las siguientes asignaciones de rol:\n\n- User1: Administrador de seguridad\n- User2: Administrador de usuarios\n\n¿En qué ámbitos se puede asignar el rol a cada usuario? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "User1",
+      "options": [
+        "Solo AU1",
+        "Solo contoso.com",
+        "AU1 y contoso.com"
+      ],
+      "correct": "Solo contoso.com"
+    },
+    {
+      "resource": "User2",
+      "options": [
+        "Solo AU1",
+        "Solo contoso.com",
+        "AU1 y contoso.com"
+      ],
+      "correct": "Solo AU1"
+    }
+  ],
+  "explanation": "<strong>Solo contoso.com (User1)</strong><ul><li>✔ El rol Administrador de seguridad no admite asignaciones con ámbito limitado a unidades administrativas.</li><li>✔ Este rol solo puede asignarse en el ámbito del inquilino completo (contoso.com).</li><li>✖ No se puede asignar únicamente en AU1.</li><li>✖ No se admite una combinación de AU1 y contoso.com.</li></ul><strong>Solo AU1 (User2)</strong><ul><li>✔ El rol Administrador de usuarios admite asignaciones con ámbito limitado a unidades administrativas.</li><li>✔ User2 puede recibir este rol específicamente en AU1.</li><li>✖ No es necesario asignarlo a todo el inquilino para cumplir el requisito.</li><li>✖ No se requiere combinar AU1 con contoso.com.</li></ul>"
+  },
+  {
+  "title": "Pregunta",
+  "text": "Tiene un inquilino de Microsoft Entra y una aplicación web de Azure llamada App1.\n\nNecesita proporcionar a los usuarios invitados un registro de autoservicio para App1. La solución debe cumplir con los siguientes requisitos:\n\n- Los usuarios invitados deben poder registrarse utilizando una contraseña de un solo uso.\n- Los usuarios deben proporcionar su nombre, apellido, ciudad y dirección de correo electrónico durante el proceso de registro.\n\n¿Qué debe configurar en el centro de administración de Microsoft Entra para cada requisito? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Contraseña de un solo uso",
+      "options": [
+        "Una suscripción vinculada",
+        "Un proveedor de identidades",
+        "Microsoft Entra Privileged Identity Management (PIM)",
+        "La configuración de colaboración externa"
+      ],
+      "correct": "Un proveedor de identidades"
+    },
+    {
+      "resource": "Detalles del usuario",
+      "options": [
+        "Un flujo de usuario",
+        "Revisiones de acceso",
+        "Un paquete de acceso",
+        "Las propiedades del inquilino"
+      ],
+      "correct": "Un flujo de usuario"
+    }
+  ],
+  "explanation": "<strong>Un proveedor de identidades</strong><ul><li>✔ La autenticación mediante contraseña de un solo uso para usuarios invitados se configura como un proveedor de identidades en Microsoft Entra.</li><li>✔ Permite que los invitados se registren usando verificación por correo electrónico con códigos temporales.</li><li>✖ Una suscripción vinculada no gestiona métodos de autenticación.</li><li>✖ PIM administra privilegios, no registros de invitados.</li><li>✖ La configuración de colaboración externa controla invitaciones, no proveedores de autenticación específicos.</li></ul><strong>Un flujo de usuario</strong><ul><li>✔ Los flujos de usuario definen la experiencia de registro y qué atributos deben recopilarse, como nombre, apellido, ciudad y correo electrónico.</li><li>✔ Permiten personalizar los campos solicitados durante el autoservicio.</li><li>✖ Las revisiones de acceso se usan para gobernanza posterior, no para registro.</li><li>✖ Los paquetes de acceso gestionan solicitudes de acceso, no recopilación de datos de registro.</li><li>✖ Las propiedades del inquilino no definen formularios de inscripción.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene una organización local de Microsoft Exchange que usa un espacio de direcciones SMTP de contoso.com.\n\nDescubre que los usuarios usan su dirección de correo electrónico para el registro de autoservicio en los servicios de Microsoft 365.\n\nNecesita obtener privilegios de administrador global en el inquilino de Azure Active Directory (Azure AD) que contiene a los usuarios que se registraron automáticamente.\n\n¿Qué cuatro acciones debe realizar en secuencia? Para responder, mueva las acciones adecuadas de la lista de acciones al área de respuesta y ordénelas en el orden correcto.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Primer paso",
+      "options": [
+        "Iniciar sesión en el centro de administración de Microsoft 365",
+        "Crear una cuenta de usuario de autoservicio en el inquilino de Azure AD",
+        "Desde el centro de administración de Microsoft 365, agregar el nombre de dominio",
+        "Responder al mensaje Convertirse en el administrador",
+        "Desde el centro de administración de Microsoft 365, quitar el nombre de dominio",
+        "Crear un registro TXT en la zona DNS de contoso.com"
+      ],
+      "correct": "Crear una cuenta de usuario de autoservicio en el inquilino de Azure AD"
+    },
+    {
+      "resource": "Segundo paso",
+      "options": [
+        "Iniciar sesión en el centro de administración de Microsoft 365",
+        "Crear una cuenta de usuario de autoservicio en el inquilino de Azure AD",
+        "Desde el centro de administración de Microsoft 365, agregar el nombre de dominio",
+        "Responder al mensaje Convertirse en el administrador",
+        "Desde el centro de administración de Microsoft 365, quitar el nombre de dominio",
+        "Crear un registro TXT en la zona DNS de contoso.com"
+      ],
+      "correct": "Iniciar sesión en el centro de administración de Microsoft 365"
+    },
+    {
+      "resource": "Tercer paso",
+      "options": [
+        "Iniciar sesión en el centro de administración de Microsoft 365",
+        "Crear una cuenta de usuario de autoservicio en el inquilino de Azure AD",
+        "Desde el centro de administración de Microsoft 365, agregar el nombre de dominio",
+        "Responder al mensaje Convertirse en el administrador",
+        "Desde el centro de administración de Microsoft 365, quitar el nombre de dominio",
+        "Crear un registro TXT en la zona DNS de contoso.com"
+      ],
+      "correct": "Responder al mensaje Convertirse en el administrador"
+    },
+    {
+      "resource": "Cuarto paso",
+      "options": [
+        "Iniciar sesión en el centro de administración de Microsoft 365",
+        "Crear una cuenta de usuario de autoservicio en el inquilino de Azure AD",
+        "Desde el centro de administración de Microsoft 365, agregar el nombre de dominio",
+        "Responder al mensaje Convertirse en el administrador",
+        "Desde el centro de administración de Microsoft 365, quitar el nombre de dominio",
+        "Crear un registro TXT en la zona DNS de contoso.com"
+      ],
+      "correct": "Crear un registro TXT en la zona DNS de contoso.com"
+    }
+  ],
+  "explanation": "<strong>Crear una cuenta de usuario de autoservicio en el inquilino de Azure AD</strong><ul><li>✔ Permite que exista un usuario dentro del inquilino donde se registraron automáticamente los usuarios.</li><li>✖ Sin una cuenta en el inquilino, no se puede iniciar el proceso de recuperación de administración.</li></ul><strong>Iniciar sesión en el centro de administración de Microsoft 365</strong><ul><li>✔ Desde este portal se administran dominios y se reciben notificaciones relacionadas con la propiedad del inquilino.</li><li>✖ No se pueden realizar acciones administrativas sin acceder al centro de administración.</li></ul><strong>Responder al mensaje Convertirse en el administrador</strong><ul><li>✔ Este mensaje aparece cuando Microsoft detecta que nadie administra formalmente el inquilino.</li><li>✔ Al responderlo se inicia el proceso para reclamar privilegios administrativos.</li><li>✖ Ignorar este mensaje impide obtener acceso como administrador global.</li></ul><strong>Crear un registro TXT en la zona DNS de contoso.com</strong><ul><li>✔ El registro TXT sirve para demostrar la propiedad del dominio contoso.com.</li><li>✔ Microsoft valida este registro antes de conceder privilegios de administrador global.</li><li>✖ Sin la verificación DNS, no se completa el proceso de toma de control del inquilino.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene un inquilino de Microsoft 365 que tiene 5,000 usuarios. Cien de los usuarios son ejecutivos. Los ejecutivos tienen un equipo de soporte dedicado.\n\nNecesita asegurarse de que el equipo de soporte pueda restablecer contraseñas y administrar la configuración de autenticación multifactor (MFA) solo para los ejecutivos. La solución debe usar el principio de privilegio mínimo.\n\n¿Qué tipo de objeto y qué rol de Microsoft Entra debe usar? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Tipo de objeto",
+      "options": [
+        "Una unidad administrativa",
+        "Un rol de administrador personalizado",
+        "Un grupo dinámico",
+        "Un grupo de Microsoft 365"
+      ],
+      "correct": "Un rol de administrador personalizado"
+    },
+    {
+      "resource": "Rol",
+      "options": [
+        "Administrador de autenticación",
+        "Administrador de grupos",
+        "Administrador de soporte técnico",
+        "Administrador de contraseñas"
+      ],
+      "correct": "Administrador de soporte técnico"
+    }
+  ],
+  "explanation": "<strong>Un rol de administrador personalizado</strong><ul><li>✔ Permite crear un rol con permisos específicos limitados a las tareas necesarias, como restablecer contraseñas y administrar MFA.</li><li>✔ Cumple con el principio de privilegio mínimo al no otorgar permisos innecesarios.</li><li>✖ Una unidad administrativa se usa para delimitar el ámbito de administración, pero no define permisos personalizados.</li><li>✖ Los grupos dinámicos y de Microsoft 365 no controlan permisos administrativos.</li></ul><strong>Administrador de soporte técnico</strong><ul><li>✔ Este rol permite restablecer contraseñas de usuarios y administrar algunos aspectos relacionados con la autenticación.</li><li>✔ Es adecuado para tareas de soporte sin otorgar privilegios elevados como administrador global.</li><li>✖ Administrador de autenticación tiene permisos más amplios sobre métodos de autenticación.</li><li>✖ Administrador de grupos gestiona grupos, no contraseñas ni MFA.</li><li>✖ Administrador de contraseñas solo se enfoca en restablecimientos básicos y no en administración de MFA completa.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Necesita identificar qué roles usar para administrar las asignaciones de roles. La solución debe cumplir con los requisitos de delegación.\n\n¿Qué debe identificar? Para responder, seleccione las opciones adecuadas en el área de respuesta.\n\nNOTA: Cada selección correcta vale un punto.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Para administrar asignaciones de roles de Microsoft Entra, usar",
+      "options": [
+        "Administrador global",
+        "Administrador de roles con privilegios",
+        "Administrador de seguridad",
+        "Administrador de acceso de usuarios"
+      ],
+      "correct": "Administrador de roles con privilegios"
+    },
+    {
+      "resource": "Para administrar asignaciones de roles de recursos de Azure, usar",
+      "options": [
+        "Administrador global",
+        "Administrador de roles con privilegios",
+        "Administrador de seguridad",
+        "Administrador de acceso de usuarios"
+      ],
+      "correct": "Administrador de acceso de usuarios"
+    }
+  ],
+  "explanation": "<strong>Administrador de roles con privilegios</strong><ul><li>✔ Este rol permite administrar y asignar roles de Microsoft Entra ID, incluidos los roles administrativos del directorio.</li><li>✔ Está diseñado específicamente para delegar la administración de roles sin otorgar privilegios de administrador global.</li><li>✖ El Administrador global tiene permisos más amplios de los necesarios.</li><li>✖ El Administrador de seguridad se centra en configuraciones de seguridad, no en la administración de roles.</li><li>✖ El Administrador de acceso de usuarios gestiona acceso a recursos de Azure, no roles del directorio.</li></ul><strong>Administrador de acceso de usuarios</strong><ul><li>✔ Este rol se usa para administrar asignaciones de roles de Azure RBAC en recursos de Azure.</li><li>✔ Permite conceder o revocar acceso a recursos como suscripciones, grupos de recursos y servicios.</li><li>✖ El Administrador global no es necesario para la administración diaria de accesos.</li><li>✖ El Administrador de roles con privilegios administra roles de Entra, no roles de recursos de Azure.</li><li>✖ El Administrador de seguridad no gestiona permisos de acceso a recursos.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Su red contiene un dominio local de Active Directory Domain Services (AD DS) que se sincroniza con un inquilino de Microsoft Entra.\n\nNecesita asegurarse de que la autenticación de usuarios siempre ocurra validando las contraseñas contra el dominio de AD DS.\n\n¿Qué debe configurar y qué debe usar? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Configurar",
+      "options": [
+        "Protección de contraseñas de Microsoft Entra",
+        "Sincronización entre inquilinos",
+        "Autenticación de paso a través",
+        "Sincronización de hash de contraseñas"
+      ],
+      "correct": "Autenticación de paso a través"
+    },
+    {
+      "resource": "Usar",
+      "options": [
+        "Microsoft Entra Connect",
+        "Microsoft Identity Manager (MIM)",
+        "El centro de administración de Microsoft Entra",
+        "El portal de cumplimiento de Microsoft Purview"
+      ],
+      "correct": "Microsoft Entra Connect"
+    }
+  ],
+  "explanation": "<strong>Autenticación de paso a través</strong><ul><li>✔ Garantiza que cada inicio de sesión se valide directamente contra los controladores de dominio de AD DS locales.</li><li>✔ No almacena hashes de contraseñas en la nube.</li><li>✖ La sincronización de hash de contraseñas valida en la nube usando un hash, no directamente contra AD DS.</li><li>✖ La protección de contraseñas solo aplica políticas de contraseñas débiles.</li><li>✖ La sincronización entre inquilinos no se relaciona con autenticación híbrida.</li></ul><strong>Microsoft Entra Connect</strong><ul><li>✔ Es la herramienta utilizada para configurar y administrar la autenticación de paso a través y la sincronización híbrida.</li><li>✔ Conecta AD DS local con Microsoft Entra.</li><li>✖ Microsoft Identity Manager es una solución más antigua y compleja.</li><li>✖ El centro de administración de Entra se usa para administración, no para la sincronización técnica.</li><li>✖ Purview se enfoca en cumplimiento, no en autenticación.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Su red local contiene un dominio de Active Directory que usa Microsoft Entra Connect para sincronizarse con un inquilino de Microsoft Entra.\n\nNecesita configurar Microsoft Entra Connect para cumplir con los siguientes requisitos:\n\n- Los inicios de sesión de Microsoft Entra deben autenticarse mediante un controlador de dominio de Active Directory.\n- Los usuarios del dominio de Active Directory deben poder usar el restablecimiento de contraseña de autoservicio (SSPR) de Microsoft Entra.\n\n¿Qué debe usar para cada requisito? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Autenticación mediante el controlador de dominio",
+      "options": [
+        "Federación con Active Directory Federation Services (AD FS)",
+        "Autenticación de paso a través",
+        "Sincronización de hash de contraseñas"
+      ],
+      "correct": "Autenticación de paso a través"
+    },
+    {
+      "resource": "SSPR",
+      "options": [
+        "Devolución de escritura de dispositivos",
+        "Devolución de escritura de grupos",
+        "Sincronización de hash de contraseñas",
+        "Devolución de escritura de contraseñas"
+      ],
+      "correct": "Devolución de escritura de contraseñas"
+    }
+  ],
+  "explanation": "<strong>Autenticación de paso a través</strong><ul><li>✔ Permite que Microsoft Entra valide las credenciales directamente contra un controlador de dominio local en tiempo real.</li><li>✔ No requiere infraestructura adicional compleja como AD FS.</li><li>✖ AD FS requiere servidores adicionales y mayor administración.</li><li>✖ La sincronización de hash de contraseñas autentica en la nube usando hashes, no directamente contra AD.</li></ul><strong>Devolución de escritura de contraseñas</strong><ul><li>✔ Permite que los cambios de contraseña realizados mediante SSPR en Microsoft Entra se escriban de nuevo en Active Directory local.</li><li>✔ Habilita SSPR para usuarios híbridos.</li><li>✖ Device writeback y Group writeback no administran contraseñas.</li><li>✖ La sincronización de hash de contraseñas no devuelve cambios al entorno local.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Su red local contiene un dominio de Active Directory Domain Services (AD DS). El dominio contiene equipos que ejecutan Windows 11.\n\nTiene una suscripción de Microsoft 365 E5.\n\nPlanea habilitar la unión híbrida y registrar los equipos en Microsoft Intune.\n\nNecesita recomendar el software que debe implementarse en el dominio y las acciones que deben realizarse en Intune.\n\n¿Qué debe incluir en la recomendación? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Dominio",
+      "options": [
+        "Conector de Intune para Active Directory",
+        "Microsoft Entra Connect",
+        "El agente de aprovisionamiento de Microsoft Entra"
+      ],
+      "correct": "Conector de Intune para Active Directory"
+    },
+    {
+      "resource": "Intune",
+      "options": [
+        "Crear una directiva de preparación de dispositivos de Windows Autopilot",
+        "Modificar el ámbito de usuario de administración de dispositivos móviles (MDM)",
+        "Modificar el ámbito de usuario de Protección de información de Windows (WIP)"
+      ],
+      "correct": "Modificar el ámbito de usuario de administración de dispositivos móviles (MDM)"
+    }
+  ],
+  "explanation": "<strong>Conector de Intune para Active Directory</strong><ul><li>✔ El Conector de Intune para Active Directory permite que los dispositivos locales se integren con Microsoft Intune para escenarios híbridos.</li><li>✔ Es necesario para habilitar la unión híbrida de dispositivos a Microsoft Entra y su posterior administración en Intune.</li><li>✖ Microsoft Entra Connect se utiliza principalmente para sincronizar identidades de usuarios y grupos, no para la inscripción directa de dispositivos en Intune.</li><li>✖ El agente de aprovisionamiento de Microsoft Entra se usa para aprovisionamiento de aplicaciones y usuarios, no para unión híbrida de equipos.</li></ul><strong>Modificar el ámbito de usuario de administración de dispositivos móviles (MDM)</strong><ul><li>✔ El ámbito de usuario de MDM determina qué usuarios tienen sus dispositivos inscritos automáticamente en Intune.</li><li>✔ Es necesario configurarlo para permitir que los equipos híbridos se administren mediante Intune.</li><li>✖ Windows Autopilot se utiliza principalmente para nuevos dispositivos o restablecimientos, no para equipos ya unidos al dominio.</li><li>✖ El ámbito de WIP se relaciona con protección de datos, no con inscripción de dispositivos.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene un nuevo inquilino de Microsoft 365 que usa un nombre de dominio contoso.onmicrosoft.com.\n\nRegistra el nombre contoso.com con un registrador de dominios.\n\nNecesita usar contoso.com como el nombre de dominio predeterminado para los nuevos usuarios de Microsoft 365.\n\n¿Qué cuatro acciones debe realizar en secuencia? Para responder, mueva las acciones adecuadas de la lista de acciones al área de respuesta y ordénelas en el orden correcto.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Primer paso",
+      "options": [
+        "Eliminar el dominio contoso.onmicrosoft.com",
+        "Agregar un nombre de dominio personalizado de contoso.com",
+        "Crear un nuevo registro TXT en DNS",
+        "Verificar correctamente el nombre de dominio",
+        "Establecer el dominio como principal"
+      ],
+      "correct": "Agregar un nombre de dominio personalizado de contoso.com"
+    },
+    {
+      "resource": "Segundo paso",
+      "options": [
+        "Eliminar el dominio contoso.onmicrosoft.com",
+        "Agregar un nombre de dominio personalizado de contoso.com",
+        "Crear un nuevo registro TXT en DNS",
+        "Verificar correctamente el nombre de dominio",
+        "Establecer el dominio como principal"
+      ],
+      "correct": "Crear un nuevo registro TXT en DNS"
+    },
+    {
+      "resource": "Tercer paso",
+      "options": [
+        "Eliminar el dominio contoso.onmicrosoft.com",
+        "Agregar un nombre de dominio personalizado de contoso.com",
+        "Crear un nuevo registro TXT en DNS",
+        "Verificar correctamente el nombre de dominio",
+        "Establecer el dominio como principal"
+      ],
+      "correct": "Verificar correctamente el nombre de dominio"
+    },
+    {
+      "resource": "Cuarto paso",
+      "options": [
+        "Eliminar el dominio contoso.onmicrosoft.com",
+        "Agregar un nombre de dominio personalizado de contoso.com",
+        "Crear un nuevo registro TXT en DNS",
+        "Verificar correctamente el nombre de dominio",
+        "Establecer el dominio como principal"
+      ],
+      "correct": "Establecer el dominio como principal"
+    }
+  ],
+  "explanation": "<strong>Agregar un nombre de dominio personalizado de contoso.com</strong><ul><li>✔ Primero se debe agregar el dominio personalizado en Microsoft 365 para iniciar el proceso de configuración.</li><li>✖ No es necesario eliminar el dominio onmicrosoft.com.</li></ul><strong>Crear un nuevo registro TXT en DNS</strong><ul><li>✔ El registro TXT se usa para demostrar la propiedad del dominio contoso.com.</li><li>✖ Sin este registro, Microsoft no puede verificar el dominio.</li></ul><strong>Verificar correctamente el nombre de dominio</strong><ul><li>✔ Microsoft valida el registro TXT para confirmar que usted es propietario del dominio.</li><li>✖ No se puede usar el dominio hasta que esté verificado.</li></ul><strong>Establecer el dominio como principal</strong><ul><li>✔ Al establecerlo como principal, los nuevos usuarios usarán contoso.com como dominio predeterminado.</li><li>✖ Si no se establece como principal, seguirá usándose contoso.onmicrosoft.com por defecto.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Necesita resolver los problemas recientes de incidentes de seguridad.\n\n¿Qué debe configurar para cada incidente? Para responder, arrastre los tipos de directiva adecuados a los problemas correctos.\n\nNOTA: Cada selección correcta vale un punto.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Credenciales filtradas",
+      "options": [
+        "Una directiva de métodos de autenticación",
+        "Una directiva de Acceso Condicional",
+        "Una directiva de riesgo de inicio de sesión",
+        "Una directiva de riesgo de usuario"
+      ],
+      "correct": "Una directiva de riesgo de usuario"
+    },
+    {
+      "resource": "Un inicio de sesión desde un navegador sospechoso",
+      "options": [
+        "Una directiva de métodos de autenticación",
+        "Una directiva de Acceso Condicional",
+        "Una directiva de riesgo de inicio de sesión",
+        "Una directiva de riesgo de usuario"
+      ],
+      "correct": "Una directiva de riesgo de inicio de sesión"
+    },
+    {
+      "resource": "Recursos accedidos desde una dirección IP anónima",
+      "options": [
+        "Una directiva de métodos de autenticación",
+        "Una directiva de Acceso Condicional",
+        "Una directiva de riesgo de inicio de sesión",
+        "Una directiva de riesgo de usuario"
+      ],
+      "correct": "Una directiva de riesgo de inicio de sesión"
+    }
+  ],
+  "explanation": "<strong>Una directiva de riesgo de usuario (Credenciales filtradas)</strong><ul><li>✔ Las credenciales filtradas se asocian al estado general de riesgo del usuario.</li><li>✔ Microsoft Entra Identity Protection eleva el riesgo del usuario cuando se detectan credenciales comprometidas.</li><li>✖ Las directivas de riesgo de inicio de sesión se aplican a eventos individuales, no al usuario completo.</li><li>✖ Las directivas de métodos de autenticación no gestionan riesgos de seguridad.</li><li>✖ Acceso Condicional no clasifica directamente estos incidentes.</li></ul><strong>Una directiva de riesgo de inicio de sesión (Navegador sospechoso)</strong><ul><li>✔ Los inicios de sesión desde navegadores sospechosos se detectan como eventos de riesgo específicos.</li><li>✔ Se administran mediante directivas de riesgo de inicio de sesión.</li><li>✖ No elevan directamente el riesgo permanente del usuario.</li></ul><strong>Una directiva de riesgo de inicio de sesión (IP anónima)</strong><ul><li>✔ El acceso desde direcciones IP anónimas se considera un evento riesgoso durante el inicio de sesión.</li><li>✔ Se controla con directivas de riesgo de inicio de sesión.</li><li>✖ No se gestiona mediante directivas de riesgo de usuario.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene un inquilino de Microsoft Entra que contiene un usuario llamado User1 y los grupos que se muestran en la siguiente tabla.\n\nNombre | Tipo | Tipo de membresía\nGroup1 | Seguridad | Asignada\nGroup2 | Seguridad | Usuario dinámico\nGroup3 | Seguridad | Dispositivo dinámico\nGroup4 | Microsoft 365 | Asignada\n\nEn el inquilino, crea los grupos que se muestran en la siguiente tabla.\n\nNombre | Tipo | Tipo de membresía\nGroupA | Seguridad | Asignada\nGroupB | Microsoft 365 | Asignada\n\n¿Qué miembros puede agregar a GroupA y GroupB? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "GroupA",
+      "options": [
+        "Solo User1",
+        "Solo User1 y Group1",
+        "Solo User1, Group1 y Group2",
+        "Solo User1, Group1 y Group4",
+        "Solo User1, Group1, Group2 y Group3",
+        "User1, Group1, Group2, Group3 y Group4"
+      ],
+      "correct": "Solo User1, Group1, Group2 y Group3"
+    },
+    {
+      "resource": "GroupB",
+      "options": [
+        "Solo User1",
+        "Solo User1 y Group4",
+        "Solo User1, Group1 y Group4",
+        "Solo User1, Group1, Group2 y Group4",
+        "User1, Group1, Group2, Group3 y Group4"
+      ],
+      "correct": "Solo User1"
+    }
+  ],
+  "explanation": "<strong>Solo User1, Group1, Group2 y Group3 (GroupA)</strong><ul><li>✔ Un grupo de seguridad con membresía asignada puede contener usuarios y otros grupos de seguridad.</li><li>✔ Group1 es un grupo de seguridad asignado y puede agregarse.</li><li>✔ Group2 y Group3 son grupos de seguridad dinámicos y también pueden agregarse como miembros.</li><li>✖ Group4 es un grupo de Microsoft 365 y no se puede agregar como miembro a un grupo de seguridad.</li></ul><strong>Solo User1 (GroupB)</strong><ul><li>✔ Un grupo de Microsoft 365 solo admite usuarios como miembros.</li><li>✖ No se pueden agregar grupos de seguridad ni otros grupos de Microsoft 365 como miembros.</li><li>✖ Por eso Group1, Group2, Group3 y Group4 no son válidos como miembros de GroupB.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Necesita cumplir con los requisitos técnicos para la administración de licencias por parte de los administradores de soporte técnico.\n\n¿Qué debe crear primero y qué herramienta debe usar? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Objeto que se debe crear para cada sucursal",
+      "options": [
+        "Una unidad administrativa",
+        "Un rol personalizado",
+        "Un grupo de seguridad dinámico de usuarios",
+        "Una unidad organizativa (OU)"
+      ],
+      "correct": "Una unidad administrativa"
+    },
+    {
+      "resource": "Herramienta que se debe usar",
+      "options": [
+        "Centro de administración de Microsoft Entra",
+        "Centro administrativo de Active Directory",
+        "Módulo de Active Directory para Windows PowerShell",
+        "Portal de cumplimiento de Microsoft Purview"
+      ],
+      "correct": "Centro de administración de Microsoft Entra"
+    }
+  ],
+  "explanation": "<strong>Una unidad administrativa</strong><ul><li>✔ Las unidades administrativas permiten delegar la administración de usuarios y licencias por ámbito dentro de Microsoft Entra.</li><li>✔ Son ideales para segmentar por sucursales u oficinas.</li><li>✖ Los roles personalizados definen permisos, pero no segmentan el alcance por usuarios.</li><li>✖ Los grupos dinámicos no proporcionan límites administrativos.</li><li>✖ Las OU pertenecen a Active Directory local, no a Microsoft Entra.</li></ul><strong>Centro de administración de Microsoft Entra</strong><ul><li>✔ Es la herramienta donde se crean unidades administrativas y se delegan roles en Microsoft Entra.</li><li>✖ El centro administrativo de Active Directory y PowerShell se usan para AD local.</li><li>✖ Purview se enfoca en cumplimiento, no en licencias.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Rol de Microsoft Entra\nUser1 | Administrador global\nUser2 | Administrador de definición de atributos\nUser3 | Administrador de seguridad\n\nEl inquilino contiene las identidades que se muestran en la siguiente tabla.\n\nNombre | Tipo\nGroup1 | Grupo de seguridad\nService1 | Entidad de servicio\nMI1 | Identidad administrada\n\n¿Qué usuarios pueden crear atributos de seguridad personalizados y a qué identidades se pueden asignar los atributos? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Pueden crear atributos de seguridad personalizados",
+      "options": [
+        "Solo User1",
+        "Solo User2",
+        "Solo User1 y User2",
+        "Solo User1 y User3",
+        "User1, User2 y User3"
+      ],
+      "correct": "Solo User2"
+    },
+    {
+      "resource": "Los atributos de seguridad personalizados se pueden asignar a",
+      "options": [
+        "Solo Group1",
+        "Solo Group1 y MI1",
+        "Solo Group1 y Service1",
+        "Solo Group1, MI1 y Service1",
+        "Solo MI1 y Service1",
+        "Solo Service1"
+      ],
+      "correct": "Solo Service1"
+    }
+  ],
+  "explanation": "<strong>Solo User2</strong><ul><li>✔ El rol Administrador de definición de atributos es el rol específico que permite crear y administrar atributos de seguridad personalizados en Microsoft Entra.</li><li>✖ El Administrador global tiene amplios permisos, pero no es el rol específico requerido para definir atributos personalizados.</li><li>✖ El Administrador de seguridad administra configuraciones de seguridad, pero no la definición de atributos personalizados.</li></ul><strong>Solo Service1</strong><ul><li>✔ Los atributos de seguridad personalizados actualmente se pueden asignar a entidades de servicio (service principals).</li><li>✖ No se admiten para grupos de seguridad.</li><li>✖ No se admiten para identidades administradas.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "PUNTO ACTIVO (HOTSPOT)\n\nNecesita crear el grupo LWGroup1 para cumplir con los requisitos de administración.\n\n¿Cómo debe completar la regla de membresía dinámica? Para responder, seleccione las opciones adecuadas en el área de respuesta.\n\nNOTA: Cada selección correcta vale un punto.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "(user.objectId -ne ___ )",
+      "options": [
+        "\"Guest\"",
+        "\"Member\"",
+        "Null"
+      ],
+      "correct": "\"Guest\""
+    },
+    {
+      "resource": "(user.userType -eq ___ )",
+      "options": [
+        "\"Guest\"",
+        "\"Member\"",
+        "Null"
+      ],
+      "correct": "\"Member\""
+    }
+  ],
+  "explanation": "<strong>(user.objectId -ne \"Guest\")</strong><ul><li>✔ La condición -ne \"Guest\" excluye a los usuarios invitados del grupo dinámico.</li><li>✖ Usar \"Member\" o Null no filtraría correctamente a los invitados.</li></ul><strong>(user.userType -eq \"Member\")</strong><ul><li>✔ Esta condición incluye únicamente a los usuarios internos del inquilino (miembros).</li><li>✖ \"Guest\" incluiría usuarios externos.</li><li>✖ Null no aplicaría un filtro válido.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene una suscripción de Microsoft 365 E5 que contiene los grupos que se muestran en la siguiente tabla.\n\nNombre | Tipo\nGroup1 | Seguridad\nGroup2 | Microsoft 365\nGroup3 | Seguridad habilitada para correo\nGroup4 | Distribución\n\nPlanea administrar los ciclos de vida de los grupos.\n\n¿Qué grupos se pueden configurar para que expiren y cuál es la duración mínima del grupo que puede establecer? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Pueden expirar",
+      "options": [
+        "Solo Group1",
+        "Solo Group2",
+        "Solo Group1 y Group3",
+        "Solo Group3 y Group4",
+        "Solo Group2, Group3 y Group4"
+      ],
+      "correct": "Solo Group2"
+    },
+    {
+      "resource": "Duración mínima",
+      "options": [
+        "3 días",
+        "7 días",
+        "14 días",
+        "30 días",
+        "45 días"
+      ],
+      "correct": "30 días"
+    }
+  ],
+  "explanation": "<strong>Solo Group2</strong><ul><li>✔ Las directivas de expiración de grupos en Microsoft Entra se aplican únicamente a los grupos de Microsoft 365.</li><li>✖ Los grupos de seguridad, los grupos de seguridad habilitados para correo y los grupos de distribución no admiten expiración automática.</li></ul><strong>30 días</strong><ul><li>✔ El período mínimo configurable para la expiración de grupos de Microsoft 365 es de 30 días.</li><li>✖ No se permiten valores menores como 3, 7 o 14 días.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene un inquilino de Microsoft Entra que contiene un usuario llamado User1. A User1 se le asigna el rol de Administrador de usuarios.\n\nNecesita configurar la configuración de colaboración externa para el inquilino para cumplir con los siguientes requisitos:\n\n- Se debe impedir que los usuarios invitados consulten las direcciones de correo electrónico del personal.\n- Los usuarios invitados deben poder acceder al inquilino solo si son invitados por User1.\n\n¿Qué tres configuraciones debe establecer? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Restricciones de acceso de usuarios invitados",
+      "options": [
+        "Los usuarios invitados tienen el mismo acceso que los miembros (más inclusivo)",
+        "Los usuarios invitados tienen acceso limitado a propiedades y membresías de objetos del directorio",
+        "El acceso de usuarios invitados está restringido a propiedades y membresías de sus propios objetos del directorio (más restrictivo)"
+      ],
+      "correct": "El acceso de usuarios invitados está restringido a propiedades y membresías de sus propios objetos del directorio (más restrictivo)"
+    },
+    {
+      "resource": "Restricciones de invitación de invitados",
+      "options": [
+        "Cualquiera en la organización puede invitar usuarios invitados, incluidos invitados y no administradores (más inclusivo)",
+        "Los usuarios miembros y los usuarios asignados a roles administrativos específicos pueden invitar usuarios invitados, incluidos invitados con permisos de miembro",
+        "Solo los usuarios asignados a roles administrativos específicos pueden invitar usuarios invitados",
+        "Nadie en la organización puede invitar usuarios invitados, incluidos los administradores (más restrictivo)"
+      ],
+      "correct": "Solo los usuarios asignados a roles administrativos específicos pueden invitar usuarios invitados"
+    },
+    {
+      "resource": "Habilitar el registro de autoservicio de invitados mediante flujos de usuario",
+      "options": [
+        "No",
+        "Sí"
+      ],
+      "correct": "No"
+    }
+  ],
+  "explanation": "<strong>El acceso de usuarios invitados está restringido a propiedades y membresías de sus propios objetos del directorio (más restrictivo)</strong><ul><li>✔ Evita que los invitados puedan buscar o consultar información de otros usuarios, como direcciones de correo electrónico del personal.</li><li>✖ Las opciones más inclusivas permiten mayor visibilidad del directorio.</li></ul><strong>Solo los usuarios asignados a roles administrativos específicos pueden invitar usuarios invitados</strong><ul><li>✔ Limita quién puede invitar invitados, asegurando que solo User1 (Administrador de usuarios) pueda hacerlo.</li><li>✖ Permitir que todos inviten invitados no cumple con el requisito.</li></ul><strong>No (registro de autoservicio)</strong><ul><li>✔ Deshabilita que los invitados se registren por su cuenta sin invitación.</li><li>✔ Garantiza que solo los invitados por User1 puedan acceder.</li><li>✖ Habilitarlo permitiría acceso sin invitación.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene una suscripción de Microsoft 365 E5 que contiene tres usuarios llamados User1, User2 y User3.\n\nNecesita configurar los usuarios como se muestra en la siguiente tabla.\n\nUsuario | Configuración\nUser1 | • Rol de Administrador de usuarios\n       • Rol de Administrador de dispositivos en la nube\n       • Rol de Administrador de gobernanza de identidades\n\nUser2 | • Rol de Administración de registros\n       • Rol de Administrador de cuarentena (grupo)\n\nUser3 | • Rol de Administrador de seguridad de endpoint\n       • Rol de Administrador de roles de Intune\n\n¿Qué portal debe usar para configurar cada usuario? Para responder, arrastre los portales adecuados a los usuarios correctos. Cada portal se puede usar una vez, más de una vez o no usarse.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "User1",
+      "options": [
+        "Centro de administración de Microsoft Entra",
+        "Centro de administración de Exchange",
+        "Portal de cumplimiento de Microsoft Purview",
+        "Centro de administración de Microsoft Intune",
+        "Centro de administración de SharePoint"
+      ],
+      "correct": "Centro de administración de Microsoft Entra"
+    },
+    {
+      "resource": "User2",
+      "options": [
+        "Centro de administración de Microsoft Entra",
+        "Centro de administración de Exchange",
+        "Portal de cumplimiento de Microsoft Purview",
+        "Centro de administración de Microsoft Intune",
+        "Centro de administración de SharePoint"
+      ],
+      "correct": "Centro de administración de Exchange"
+    },
+    {
+      "resource": "User3",
+      "options": [
+        "Centro de administración de Microsoft Entra",
+        "Centro de administración de Exchange",
+        "Portal de cumplimiento de Microsoft Purview",
+        "Centro de administración de Microsoft Intune",
+        "Centro de administración de SharePoint"
+      ],
+      "correct": "Centro de administración de Microsoft Intune"
+    }
+  ],
+  "explanation": "<strong>Centro de administración de Microsoft Entra (User1)</strong><ul><li>✔ Los roles de Administrador de usuarios, Administrador de dispositivos en la nube y Administrador de gobernanza de identidades se administran desde Microsoft Entra.</li><li>✖ Exchange, Intune y Purview no gestionan roles principales del directorio.</li></ul><strong>Centro de administración de Exchange (User2)</strong><ul><li>✔ Los roles de administración de registros y cuarentena están relacionados con correo y seguridad de Exchange.</li><li>✔ Se configuran desde el portal de Exchange.</li><li>✖ Entra no administra estas funciones específicas de mensajería.</li></ul><strong>Centro de administración de Microsoft Intune (User3)</strong><ul><li>✔ Los roles de seguridad de endpoint e Intune se configuran directamente en Intune.</li><li>✖ Entra solo gestiona roles de directorio generales.</li><li>✖ Exchange y Purview no controlan la administración de dispositivos.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene una suscripción de Microsoft 365 E5 que contiene dos usuarios llamados User1 y User2.\n\nNecesita asegurarse de que User1 pueda crear revisiones de acceso para grupos y que User2 pueda revisar el informe de historial de todas las revisiones de acceso completadas. La solución debe usar el principio de privilegio mínimo.\n\n¿Qué rol debe asignar a cada usuario? Para responder, arrastre los roles adecuados a los usuarios correctos. Cada rol se puede usar una vez, más de una vez o no usarse.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "User1",
+      "options": [
+        "Administrador global",
+        "Lector global",
+        "Lector de informes",
+        "Operador de seguridad",
+        "Lector de seguridad",
+        "Administrador de usuarios"
+      ],
+      "correct": "Administrador global"
+    },
+    {
+      "resource": "User2",
+      "options": [
+        "Administrador global",
+        "Lector global",
+        "Lector de informes",
+        "Operador de seguridad",
+        "Lector de seguridad",
+        "Administrador de usuarios"
+      ],
+      "correct": "Lector global"
+    }
+  ],
+  "explanation": "<strong>Administrador global (User1)</strong><ul><li>✔ El administrador global tiene permisos completos para crear y administrar revisiones de acceso, incluidos los grupos.</li><li>✖ Los roles de lector o de seguridad no permiten crear revisiones de acceso.</li><li>✖ El administrador de usuarios no tiene permisos para administrar revisiones de acceso.</li></ul><strong>Lector global (User2)</strong><ul><li>✔ El lector global puede ver informes y datos en todo el inquilino, incluidos los historiales de revisiones de acceso.</li><li>✖ No puede realizar cambios, lo que cumple con el principio de privilegio mínimo.</li><li>✖ Otros roles no garantizan acceso completo de solo lectura a los informes de revisiones.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "PUNTO ACTIVO (HOTSPOT)\n\nTiene un inquilino de Microsoft Entra que contiene un usuario llamado User1.\n\nUn administrador elimina a User1.\n\nNecesita identificar lo siguiente:\n\n- ¿Cuál es el número máximo de días durante los cuales tiene la opción de restaurar la cuenta de User1?\n- ¿Cuál es el rol con menos privilegios que se puede usar para restaurar a User1?\n\nPara responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Número de días",
+      "options": [
+        "15",
+        "30",
+        "90",
+        "180"
+      ],
+      "correct": "30"
+    },
+    {
+      "resource": "Rol",
+      "options": [
+        "Administrador de usuarios",
+        "Administrador de red",
+        "Administrador de soporte técnico",
+        "Administrador de nombres de dominio"
+      ],
+      "correct": "Administrador de usuarios"
+    }
+  ],
+  "explanation": "<strong>30 días</strong><ul><li>✔ En Microsoft Entra, los usuarios eliminados se conservan en estado eliminados (soft delete) durante 30 días.</li><li>✔ Durante este período pueden restaurarse sin pérdida permanente.</li><li>✖ Después de 30 días, la cuenta se elimina de forma definitiva.</li></ul><strong>Administrador de usuarios</strong><ul><li>✔ El rol de Administrador de usuarios tiene permisos para restaurar cuentas de usuario eliminadas.</li><li>✔ Es el rol con menos privilegios que permite esta acción.</li><li>✖ El Administrador de red no administra usuarios.</li><li>✖ El Administrador de soporte técnico no puede restaurar cuentas eliminadas.</li><li>✖ El Administrador de nombres de dominio solo gestiona dominios.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Su red contiene un dominio de Active Directory local llamado contoso.com que se sincroniza con Microsoft Entra mediante Microsoft Entra Connect. El dominio contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Nombre principal de usuario (UPN) | Dirección proxy\nUser1 | user1@contoso.com | smtp:user1@contoso.com, smtp:sales@contoso.com\nUser2 | user2@contoso.com | smtp:user2@contoso.com, smtp:user.2@contoso.com, smtp:service@contoso.com\n\nDesde Usuarios y equipos de Active Directory, agrega el siguiente usuario:\n\nNombre: User3\nUPN: user3@contoso.com\nDirecciones proxy: smtp:user3@contoso.com, smtp:sales@contoso.com\n\nDesde Usuarios y equipos de Active Directory, actualiza el atributo proxyAddresses para cada usuario como se muestra en la siguiente tabla.\n\nNombre | Dirección proxy\nUser1 | smtp:admin@contoso.com\nUser2 | smtp:sales@contoso.com\n\nEjecuta una sincronización manual.\n\n¿Qué estado de sincronización devolverá Microsoft Entra Connect para cada usuario? Para responder, arrastre los estados adecuados a los usuarios correctos.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "User1@contoso.com",
+      "options": [
+        "Se produce un error AttributeValueMustBeUnique",
+        "Se produce un error InvalidSoftMatch",
+        "Se produce un error ObjectTypeMismatch",
+        "Sincronizado correctamente"
+      ],
+      "correct": "Sincronizado correctamente"
+    },
+    {
+      "resource": "User2@contoso.com",
+      "options": [
+        "Se produce un error AttributeValueMustBeUnique",
+        "Se produce un error InvalidSoftMatch",
+        "Se produce un error ObjectTypeMismatch",
+        "Sincronizado correctamente"
+      ],
+      "correct": "Se produce un error AttributeValueMustBeUnique"
+    },
+    {
+      "resource": "User3@contoso.com",
+      "options": [
+        "Se produce un error AttributeValueMustBeUnique",
+        "Se produce un error InvalidSoftMatch",
+        "Se produce un error ObjectTypeMismatch",
+        "Sincronizado correctamente"
+      ],
+      "correct": "Se produce un error InvalidSoftMatch"
+    }
+  ],
+  "explanation": "<strong>User1 – Sincronizado correctamente</strong><ul><li>✔ La nueva dirección proxy smtp:admin@contoso.com es única y no entra en conflicto con otros objetos.</li><li>✔ No existe duplicación con otros valores en el directorio.</li></ul><strong>User2 – Error AttributeValueMustBeUnique</strong><ul><li>✔ User2 se configura con smtp:sales@contoso.com.</li><li>✔ Esa misma dirección ya está asignada previamente a otro usuario (User3 al momento de crearse).</li><li>✔ Microsoft Entra requiere que los valores de proxyAddresses sean únicos.</li></ul><strong>User3 – Error InvalidSoftMatch</strong><ul><li>✔ User3 se crea con smtp:sales@contoso.com como una de sus direcciones proxy.</li><li>✔ Luego ese valor entra en conflicto cuando se reasigna durante la sincronización.</li><li>✔ Esto provoca un conflicto de coincidencia suave (soft match) no válido.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Tipo de usuario | Sincronizado con el directorio\nUser1 | Miembro | Sí\nUser2 | Miembro | No\nUser3 | Invitado | No\n\n¿Para qué usuarios puede configurar la propiedad Cargo (Job title) y la propiedad Ubicación de uso (Usage location) en Microsoft Entra ID? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Propiedad de cargo (Job title)",
+      "options": [
+        "Solo User2",
+        "Solo User1 y User2",
+        "Solo User2 y User3",
+        "User1, User2 y User3"
+      ],
+      "correct": "Solo User1 y User2"
+    },
+    {
+      "resource": "Propiedad de ubicación de uso (Usage location)",
+      "options": [
+        "Solo User2",
+        "Solo User1 y User2",
+        "Solo User2 y User3",
+        "User1, User2 y User3"
+      ],
+      "correct": "User1, User2 y User3"
+    }
+  ],
+  "explanation": "<strong>Solo User1 y User2 (Job title)</strong><ul><li>✔ La propiedad Cargo se puede editar para usuarios miembro.</li><li>✔ User1 es un usuario sincronizado, pero el valor puede administrarse desde Microsoft Entra si no está bloqueado por sincronización.</li><li>✔ User2 es un usuario en la nube y se puede modificar sin restricciones.</li><li>✖ Los usuarios invitados (User3) no admiten edición de la propiedad Cargo.</li></ul><strong>User1, User2 y User3 (Usage location)</strong><ul><li>✔ La propiedad Ubicación de uso se puede configurar para usuarios sincronizados, usuarios en la nube y usuarios invitados.</li><li>✔ Es necesaria para asignar licencias de Microsoft 365.</li><li>✔ No está restringida por tipo de usuario.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Necesita cumplir con los requisitos técnicos para la administración de licencias por parte de los administradores de soporte técnico.\n\n¿Qué debe crear primero y qué herramienta debe usar? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Objeto que se debe crear para cada sucursal",
+      "options": [
+        "Una unidad administrativa",
+        "Un rol personalizado",
+        "Un grupo de seguridad dinámico de usuarios",
+        "Una unidad organizativa (OU)"
+      ],
+      "correct": "Una unidad administrativa"
+    },
+    {
+      "resource": "Herramienta que se debe usar",
+      "options": [
+        "Centro de administración de Azure Active Directory",
+        "Centro administrativo de Active Directory",
+        "Módulo de Active Directory para Windows PowerShell",
+        "Centro de administración de Microsoft 365"
+      ],
+      "correct": "Centro de administración de Azure Active Directory"
+    }
+  ],
+  "explanation": "<strong>Una unidad administrativa</strong><ul><li>✔ Las unidades administrativas permiten agrupar usuarios por sucursal y delegar la administración de licencias con un alcance limitado.</li><li>✔ Son el mecanismo recomendado en Microsoft Entra para segmentar la administración.</li><li>✖ Los roles personalizados definen permisos, pero no delimitan usuarios por sucursal.</li><li>✖ Los grupos dinámicos no controlan el alcance administrativo.</li><li>✖ Las OU son objetos de Active Directory local, no de Microsoft Entra.</li></ul><strong>Centro de administración de Azure Active Directory</strong><ul><li>✔ Es la herramienta donde se crean y administran las unidades administrativas en Microsoft Entra.</li><li>✖ El centro administrativo de Active Directory y PowerShell son para entornos locales.</li><li>✖ El centro de administración de Microsoft 365 no administra unidades administrativas de Entra.</li></ul>"
+},
+{
+  "title": "Pregunta",
+  "text": "Tiene una suscripción de Azure.\n\nNecesita crear dos roles personalizados llamados Role1 y Role2. La solución debe cumplir con los siguientes requisitos:\n\n- Los usuarios asignados a Role1 pueden crear o eliminar instancias de Azure Container Apps.\n- Los usuarios asignados a Role2 pueden aplicar reglas de endurecimiento adaptativo de red.\n\n¿Qué permisos del proveedor de recursos se requieren para cada rol? Para responder, seleccione las opciones adecuadas en el área de respuesta.",
+  "resources": [],
+  "answers": [
+    {
+      "resource": "Role1",
+      "options": [
+        "Microsoft.App",
+        "Microsoft.Compute",
+        "Microsoft.Management",
+        "Microsoft.Security"
+      ],
+      "correct": "Microsoft.Compute"
+    },
+    {
+      "resource": "Role2",
+      "options": [
+        "Microsoft.App",
+        "Microsoft.Compute",
+        "Microsoft.Network",
+        "Microsoft.Security"
+      ],
+      "correct": "Microsoft.Security"
+    }
+  ],
+  "explanation": "<strong>Role1 – Microsoft.Compute</strong><ul><li>✔ Azure Container Apps se administran mediante recursos de cómputo dentro de Azure.</li><li>✔ Las operaciones de creación y eliminación requieren permisos del proveedor Microsoft.Compute.</li><li>✖ Microsoft.App se usa para aplicaciones, pero no controla directamente instancias de cómputo.</li><li>✖ Microsoft.Management se usa para administración de recursos generales.</li><li>✖ Microsoft.Security no administra recursos de cómputo.</li></ul><strong>Role2 – Microsoft.Security</strong><ul><li>✔ Las reglas de endurecimiento adaptativo de red forman parte de las capacidades de seguridad de Microsoft Defender for Cloud.</li><li>✔ Estas configuraciones se administran mediante el proveedor Microsoft.Security.</li><li>✖ Microsoft.Network administra redes, pero no las políticas de seguridad adaptativa.</li><li>✖ Microsoft.Compute y Microsoft.App no gestionan controles de seguridad.</li></ul>"
+}
+
+
+
+  ]
+}
